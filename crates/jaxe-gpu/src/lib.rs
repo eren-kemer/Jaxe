@@ -73,6 +73,8 @@ mod made;
 mod minmax_watch;
 /// Streamed mip levels on the card, under handles (in the title's memory's place).
 pub mod mips;
+/// Test build only: paints textures by itself for benchmarks.
+pub mod bench_paint;
 /// Live texture overrides for native mods (exported by the exe as `larp_texture_*`).
 pub mod texture_override;
 mod ownedslab;

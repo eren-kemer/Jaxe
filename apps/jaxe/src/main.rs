@@ -193,6 +193,7 @@ fn main() -> Result<()> {
     // Before any library or thread of ours takes the low 4 GiB: the title's
     // 32-bit memory needs nearly all of it (`jaxe_hle::reserve_low_bank`).
     jaxe_hle::reserve_low_bank();
+    jaxe_gpu::bench_paint::start(); // test build only: after the low 4 GiB is held
     jaxe_tracy::thread_name("jaxe-main");
     jaxe_tracy::wait_for_profiler();
     let cli = Cli::parse();
