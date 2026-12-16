@@ -1981,7 +1981,7 @@ fn complete(store: &mut Store, handle: u64, r: &mut Record, c: Change) {
                 add(CARD_BYTES, bytes);
                 if !subresources.is_empty() {
                     ops.push(Op::Copy {
-                        from: source_of(&old),
+                        from: source_of(old),
                         into: hosted.clone(),
                         subresources,
                     });
